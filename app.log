@@ -1,0 +1,28 @@
+/Users/sahil/Desktop/AI/stockgpt-poc/app.py:294: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: theme. Please pass these parameters to launch() instead.
+  with gr.Blocks(title="StockGPT - AI Stock Research", theme=gr.themes.Soft()) as demo:
+Traceback (most recent call last):
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/routes.py", line 1327, in predict
+    output = await route_utils.call_process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/route_utils.py", line 355, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/blocks.py", line 2163, in process_api
+    data = await self.postprocess_data(block_fn, result["prediction"], state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/blocks.py", line 1940, in postprocess_data
+    prediction_value = block.postprocess(prediction_value)
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/components/chatbot.py", line 704, in postprocess
+    self._check_format(value)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/sahil/Desktop/AI/stockgpt-poc/venv/lib/python3.13/site-packages/gradio/components/chatbot.py", line 402, in _check_format
+    raise Error(
+        "Data incompatible with messages format. Each message should be a dictionary with 'role' and 'content' keys or a ChatMessage object."
+    )
+gradio.exceptions.Error: "Data incompatible with messages format. Each message should be a dictionary with 'role' and 'content' keys or a ChatMessage object."

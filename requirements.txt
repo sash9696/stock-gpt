@@ -1,0 +1,14 @@
+# StockGPT POC Dependencies
+
+# UI
+gradio>=4.0.0
+
+# LLM
+openai>=1.0.0
+
+# Data Sources
+yfinance>=0.2.0
+duckduckgo-search>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
